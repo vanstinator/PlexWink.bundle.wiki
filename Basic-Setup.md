@@ -1,5 +1,3 @@
-Welcome to the PlexWink.bundle wiki!
-
 # Basic Room Setup
 Due to the way channels work in Plex this may feel a little bit like a hack if you're doing this through Plex Web. Essentially what I've done is hijacked the PlexWink "search" function and treat the query like a user input. Please ensure you've setup all of your channel settings before continuing with this guide.
 
