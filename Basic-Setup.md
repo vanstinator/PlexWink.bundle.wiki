@@ -2,6 +2,7 @@
 Due to the way channels work in Plex this may feel a little bit like a hack if you're doing this through Plex Web. Essentially what I've done is hijacked the PlexWink "search" function and treat the query like a user input. Please ensure you've setup all of your channel settings before continuing with this guide.
 
 1. When you first open PlexWink for the first time you'll be treated to a screeen that looks something like this:
+
 ![Initial View](https://pn3jbw-bn1306.files.1drv.com/y3m-7u113VNyM128ZAC_8YSB8rAc10NX6r5BT1mxTDeBz3w6IN4CaV4bU-XaceKKDaVUorQt2N4XgIlHufNhfalfggIP7eqhV0Wj5ZSb0m9QnR5Wg-ejNX1q2BjBUUQbjLg6BY4Af4Q-rjfL_8spLo8ENKS605NDyz5QG5UQT79-N4?width=390&height=362&cropmode=none)
 
 2. As you can see it's a bit sparse and the channel isn't very useful yet. Inside the search box in Plex Web type in the name of the room you'd like to configure. For this guide we'll assume going forward your room is called _Living Room_.
