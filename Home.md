@@ -1,5 +1,6 @@
 # Basic Room Setup
-After installing PlexWink the channel won't actually do anything until it has a room configured. A room is essentially a collection of Plex players that trigger actions and [Wink](http://www.wink.com/) light groups that received the action. The current default video-only actions are:
+
+Before PlexWink will interact with Wink lights it needs to be configured. PlexWink organizes players and lights via a room concept. A room is essentially a collection of Plex players that trigger actions and [Wink](http://www.wink.com/) light groups that received the action. The current default video-only actions are:
 
 * Play an item - Turn off the lights
 * Pause an item - Dim the lights
