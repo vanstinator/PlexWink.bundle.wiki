@@ -1,17 +1,21 @@
-# Basic Room Setup
+# Set Up PlexWink
 
-Before PlexWink will interact with Wink lights it needs to be configured. PlexWink organizes players and lights via a room concept. A room is essentially a collection of Plex players that trigger actions and [Wink](http://www.wink.com/) light groups that received the action. The current default video-only actions are:
+PlexWink is a Plex Channel that is designed to give Plex control of your home's smart lighting capabilities. The channel will monitor your Plex server for play criteria that you set up with the channel. If any of the criteria are met PlexWink will turn your lights off when Plex is playing a media item and will turn them back on when you are finished.
 
-* Play an item - Turn off the lights
-* Pause an item - Dim the lights
-* Stop an item - Turn on the lights
+The channel logic is designed around the concept of a room. A room is just a collection of lights and clients. If you have multiple rooms in your home where you use Plex the channel supports that too! PlexWink can create and store as many rooms as one needs.
 
-These actions are triggered for any light group in a room and can be triggered from any player assigned to that room.
+### Creating a Room
 
-To create a room start by click on the PlexWink channel icon and clicking on the _Create a Room_ menu item.
+To create a room in PlexWink click `Create a Room` and fill in the text field with the desired room name.
 
-> Plex Web requires that text is entered exclusively through the search field. In this case open Plex Wink and type the desired room name into the search field. After hitting enter the room will appear as an item in the menu.
+> Plex Web will not show this button. Instead text must be entered in the search field. From the home screen of PlexWink type in the name of the room being created into the search field and hit enter.
 
-Configuring a room is simple. Select the room that is to be configured. This will bring up the options for that specific room on another screen. To add light groups simply select the _Select Lights_ option and do the same for players.
+PlexWink will take you back to the home screen of the channel where there will now be a button with the name of the new room you just created.
 
-To ensure things have been set up correctly a media item should be played via one of the selected players. If the lights update accordingly the room configuration is correct. If there are problems support can be found via the official support thread at https://forums.plex.tv/discussion/205647/rel-plexwink-control-your-wink-smart-lights-with-plex
+### Adding lights and devices
+
+Navigate to the home screen of PlexWink and click on the room that is to be configured. On the next screen click on `Select lights`. A list of the Wink light groups will be displayed. Select the groups you would like to trigger for this room. After selecting the lights click `Select devices` and select the devices that are in the room. These devices will determine whether or not Plex controls your lights when media playback is detected.
+
+### Support
+
+Support is available on the Plex forums. Please do not open an issue on GitHub unless told by me or you have done sufficient technical analysis. I will close any issues that are not technical in nature. The forum thread where support can be had is https://forums.plex.tv/discussion/205647/rel-plexwink-control-your-wink-smart-lights-with-plex
